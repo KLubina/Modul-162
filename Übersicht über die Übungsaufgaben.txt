@@ -1,0 +1,47 @@
+Gedanken und allgemeine Einführung über Daten
+-162-1A
+
+Graphiken für Daten erstellen (in Excel)
+-162-1B
+--Ausgewählte Daten auswählen
+--Daten-Analyse und Pivot-Tabelle erstellen
+--Daten in der Pivot-Tabelle-Seite auswählen und Graphik erstellen (vorgeschlagene Grafik)
+--beim Pinsel der Graphik das Design ändern damit es besser wird
+
+Daten in Tabelle strukturieren, veranschaulichen (in Excel)
+-162-1C
+--Alle zu strukturierende Daten markieren
+--Funktion bei Excel benutzen, Zellenumbruch auswählen (von Anfang bis Ende)
+--bei ungeordnheit manuell Zellen einfügen oder löschen (auf der Seite, Spalte) damit es geordnet wird
+
+Allgemeines über den Datenschutz
+-162-2A
+--Prinzipien des Datenschutzes
+--Daten bewerten können ob ihre (unbewilligte) Aufbewahrung/Bearbeitung gegen den Datenschutz verstossen oder nicht 
+
+Datentypen erkennen (Text, Zahl, Bild, Datum, Metadaten, Liste)
+-162-2B
+--Den einzigen Datentyp von hier welcher einzeln erklärt werden sollte sind Metadaten, der Rest ist selbsterklärend. Metadaten= Dokumenteigenschaften, die auch als Metadaten bezeichnet werden, sind Details zu einer Datei, mit denen die Datei beschrieben oder identifiziert wird. Sie enthalten die Informationen über Merkmale anderer Daten enthalten wie z.B. Systemanforderungen.
+--In etwa all diese Datentypen sind oben im Excel bei den Zahlenformaten (am Anfang meist als Standard eingestellt) änderbar und bestimmbar.
+
+Entity-Relationship-Model (ERM)
+-162-3A
+-162-3B
+
+Normalform 1-3 (NF)
+-162-4A
+-162-4B
+-162-4C
+-162-5A (die beste und kompleteste Übung zur Normalform)
+
+Entity-Relationsship-Model (ERM)
+-162-5B
+-162-5C
+-162-6A
+
+Perfektionierung der ERM (Repetition)
+-162-6B
+-162-6C
+-162-7A
+-162-7B
+-162-7C
